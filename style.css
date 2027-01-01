@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --purple500:#281154;
+    --purple300:#270082;
+    --purple600:#1b0058;
+    --red600:#dc0000;
+    --body:#f9f6ff;
+    --max-width:1200px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    line-height: 1.4;
+    scroll-behavior: smooth;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: var(--purple300);
+    box-shadow: 2px 0 6px rgba(0, 0, 0, 1.9);
+    
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    color: white;
+}
+
+.logo{
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.navbar ul{
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+}
+
+.navbar ul a{
+    text-decoration: none;
+    font-weight: 500;
+    color: white;
+    transition: all 0.2s ease-in-out;
+    border: 2px solid transparent;
+}
+
+.navbar ul a:hover{
+    border-bottom: 2px solid white;
+}
+
+section{
+    padding: 0 85px;
+    scroll-margin-top: 50px;
+}
+
+.hero_section{
+    background-image: url(images/hero_image.png);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.text_container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: white;
+}
+
+.text_container h1{
+    font-size: 96px;
+}
+
+.text_container h3{
+    font-size: 32px;
+}
+
+.music{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 550px;
+    background-color: var(--purple500);
+    padding: 20px 0;
+    color: white;
+}
+
+.text-container{
+    padding: 0 80px;
+}
+
+.text-container h2{
+    font-size: 24px;
+    padding-bottom: 20px;
+}
+
+.text-container h4{
+    font-size: 16px;
+}
+
+button{
+    padding: 10px 15px;
+    border: none;
+    transition: all 0.2s ease-in-out;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+
+.primary-btn{
+    margin: 30px 0;
+    color: white;
+    background-color: var(--red600);
+}
+
+.secondary-btn{
+    color: white;
+    background-color: var(--purple300);
+}
+
+.music-player{
+    margin-top: -450px;
+    position: relative;
+    top: 480px;
+}
+
+.about-music{
+    margin-top: 500px;
+    display: grid;
+    place-items: center;
+    gap: 50px;
+    text-align: center;
+}
+
+.video{
+    margin-top: 50px;
+    background-image: url(images/video.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    color: white;
+    text-align: center;
+}
+
+.video .container h3{
+    padding-bottom: 20px;
+}
+
+.video .container p{
+    font-size: 15px;
+    font-weight: 300;
+    text-align: justify;
+}
+
+.gift-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 80px;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.bottom{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+    background-color: var(--purple600);
+    padding: 20px 80px;
+    color: white;
+}
+
+.bottom h4{
+    font-size: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid white;
+}
+
+.bottom ul{
+    list-style: none;
+    font-size: 14px;
+    padding-top: 10px;
+}
+
+.copyright{
+    text-align: center;
+    color: white;
+    padding: 15px;
+    background-color: var(--purple300);
+}
